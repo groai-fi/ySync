@@ -57,7 +57,7 @@
 		"eslint-plugin-react-hooks": "^4.6.0",
 		"eslint-plugin-tailwindcss": "^3.13.0",
 		"eslint-plugin-unused-imports": "^3.0.0",
-		"postcss": "^8.4.16",
+		"postcss": "^8.5.23",
 		"postcss-import": "^15.0.0",
 		"postcss-nesting": "^10.2.0",
 		"sass": "^1.54.9",
